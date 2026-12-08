@@ -67,3 +67,21 @@ int main()
   // Terminate if the code reaches this point.
   std::terminate();
 }
+
+#include "FreeRTOS.h"
+#include "task.h"
+
+void task_a(void* params);
+void task_b(void* params);
+
+int main()
+{
+  xTaskCreate(task_a, "task_a", 512, nullptr, tskIDLE_PRIORITY + 3, nullptr);
+  xTaskCreate(task_b, "task_b", 256, nullptr, tskIDLE_PRIORITY + 1, nullptr);
+  vTaskStartScheduler();
+  // Only reached if the scheduler fails to start (e.g. not enough heap
+  // for the idle task)
+  while (true) {
+    continue;
+  }
+}
