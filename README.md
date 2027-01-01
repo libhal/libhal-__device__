@@ -1,5 +1,13 @@
 # libhal-__device__
 
+> [!IMPORTANT]
+> This template is obsolete in libhal 5. It's for libhal 4 libraries only, and
+> this repository will be archived.
+>
+> To start a library for libhal 5, run
+> `conan new libhal_library -d name=<name> -o <name>`. See the
+> [`libhal_library` template](https://github.com/libhal/conan-config2#-libhal_library-template).
+
 [![✅ Checks](https://github.com/libhal/libhal-__device__/actions/workflows/ci.yml/badge.svg)](https://github.com/libhal/libhal-__device__/actions/workflows/ci.yml)
 [![GitHub stars](https://img.shields.io/github/stars/libhal/libhal-__device__.svg)](https://github.com/libhal/libhal-__device__/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/libhal/libhal-__device__.svg)](https://github.com/libhal/libhal-__device__/network)
